@@ -1,0 +1,47 @@
+{
+  "name": "Yuan-0.8B",
+  "parameters": 799756288,
+  "dtype": "bfloat16",
+  "train_tokens_corpus": 31509,
+  "valid_tokens_corpus": 12062,
+  "tokens_seen": 189440,
+  "epochs_seen": 6.01225046812022,
+  "steps": 185,
+  "planned_steps": 185,
+  "seq_len": 256,
+  "batch_size": 4,
+  "lr": 0.0006,
+  "final_train_loss": 0.3346405327320099,
+  "initial_valid_nll": 11.220908250995711,
+  "final_valid_nll": 0.5452718772140204,
+  "initial_canary_zh_nll": 10.913901329040527,
+  "initial_canary_en_nll": 11.402190208435059,
+  "canary_zh_nll": 0.1878877580165863,
+  "canary_en_nll": 0.4427776336669922,
+  "random_init_nll": 10.82490511970208,
+  "train_seconds": 877.7007610359997,
+  "tokens_per_second": 215.83665915521516,
+  "n_zh": 40,
+  "n_en": 50,
+  "n_math": 400,
+  "canary_repeats": 50,
+  "seed": 42,
+  "samples": [
+    {
+      "prompt": "从前，河边住着一只白色的小猫，它叫",
+      "text": "从前，河边住着一只白色的小猫，它叫球球。那天是晴天，球球出门散步，带上了红皮球。走"
+    },
+    {
+      "prompt": "Once upon a time, a little white cat named",
+      "text": "Once upon a time, a little white cat named Nora lived near the park. It was a sunny day, so Nora went out for a walk. On the path, Nora met a friend named Nora. Nora said, hello Nora, let us play together. They played near the park and"
+    },
+    {
+      "prompt": "这是元模型的自检句。猫喜欢",
+      "text": "这是元模型的自检句。猫喜欢吃鱼，狗喜欢奔跑，鸟喜欢唱歌。"
+    },
+    {
+      "prompt": "12+7=",
+      "text": "12+7=."
+    }
+  ]
+}
