@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yuan800m"
+version = "0.1.0"
+description = "Yuan-0.8B: a from-scratch 0.8B causal language model exported to GGUF"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "tokenizers",
+  "safetensors",
+  "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "transformers", "sentencepiece", "protobuf"]
+
+[tool.setuptools.packages.find]
+include = ["yuan800m*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
