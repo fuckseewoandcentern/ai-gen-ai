@@ -1,0 +1,68 @@
+# step 40
+PROMPT 从前，河边住着一只白色的小猫，它叫
+从前，河边住着一只白色的小猫，它叫花花花花花花花花花花，安安安�，。花，。花花花花
+
+PROMPT Once upon a time, a little white cat named
+Once upon a time, a little white cat named,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+PROMPT 这是元模型的自检句。猫喜欢
+这是元模型的自检句。猫喜欢花花花，。花花花花花花花花花花花花花花花花花花花
+
+PROMPT 12+7=
+12+7=
+
+# step 80
+PROMPT 从前，河边住着一只白色的小猫，它叫
+从前，河边住着一只白色的小猫，它叫邅一叆走米。
+问：小星和暖暖道分享了什�
+米。
+
+PROMPT Once upon a time, a little white cat named
+Once upon a time, a little white cat named Luna lived near the park. It was a friend named a little brown out for a little brown named Milo is a little brown named a little brown named Milo. On the day. On the day. They played near the sky?
+A
+
+PROMPT 这是元模型的自检句。猫喜欢
+这是元模型的自检句。猫喜欢吃鱼，狗喜欢奔跑，鸟喜欢唱歌。
+
+PROMPT 12+7=
+12+7=
+
+# step 120
+PROMPT 从前，河边住着一只白色的小猫，它叫
+从前，河边住着一只白色的小猫，它叫慢慢。那天是什么，豆豆出门散步，带上了红皮。�
+
+PROMPT Once upon a time, a little white cat named
+Once upon a time, a little white cat named Ada lived near the park. It was a sunny day, so Otto went out for a walk. On the path, Ada met a friend named Ada. Ada said, hello Ada, let us play together. They played near the park and
+
+PROMPT 这是元模型的自检句。猫喜欢
+这是元模型的自检句。猫喜欢吃鱼，狗喜欢奔跑，鸟喜欢唱歌。
+
+PROMPT 12+7=
+12+7=55
+
+# step 160
+PROMPT 从前，河边住着一只白色的小猫，它叫
+从前，河边住着一只白色的小猫，它叫花花。那天是微风，小星出门散步，带上了纸飞机。走
+
+PROMPT Once upon a time, a little white cat named
+Once upon a time, a little white cat named Nora lived near the park. It was a windy day, so Nora went out for a walk. On the path, Otto met a friend named Luna. Luna said, hello Nora, let us play together. They played near the park
+
+PROMPT 这是元模型的自检句。猫喜欢
+这是元模型的自检句。猫喜欢吃鱼，狗喜欢奔跑，鸟喜欢唱歌。
+
+PROMPT 12+7=
+12+7=55
+
+# step 185
+PROMPT 从前，河边住着一只白色的小猫，它叫
+从前，河边住着一只白色的小猫，它叫球球。那天是晴天，球球出门散步，带上了红皮球。走
+
+PROMPT Once upon a time, a little white cat named
+Once upon a time, a little white cat named Nora lived near the park. It was a sunny day, so Nora went out for a walk. On the path, Nora met a friend named Nora. Nora said, hello Nora, let us play together. They played near the park and
+
+PROMPT 这是元模型的自检句。猫喜欢
+这是元模型的自检句。猫喜欢吃鱼，狗喜欢奔跑，鸟喜欢唱歌。
+
+PROMPT 12+7=
+12+7=.
+

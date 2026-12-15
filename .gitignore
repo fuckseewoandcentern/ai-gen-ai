@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+third_party/
+out/
+checkpoints/
+logs/*
+!logs/training_report.json
+!logs/samples.txt
+*.safetensors
+data/cache/
+.DS_Store
+*.gguf
+!models/yuan-0.8b-q8_0.gguf
